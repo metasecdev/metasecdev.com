@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MetaSecDev — Security research and engineering</title>
+  <meta name="description" content="MetaSecDev is an independent practice for security research and engineering, led by Brian B Taylor.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="wordmark">MetaSecDev</p>
+      <p class="tagline">Security research and engineering.</p>
+      <p class="byline">Brian B Taylor, CEO and CISO</p>
+      <nav class="nav" aria-label="Page">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#security">Security research</a>
+        <a href="#how-we-work">How we work</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <section id="about" aria-labelledby="about-heading">
+        <h1 id="about-heading">About</h1>
+        <p class="reviewed">Last reviewed 21 November 2026</p>
+        <p class="lede">MetaSecDev is an independent practice for security research and engineering, led by Brian B Taylor. Research is presented in plain language, with methods, measured results and open questions stated as they stand. The pages below show the areas of work; public links appear only where a repository or publication is already public.</p>
+        <p class="note"><strong>To confirm — services wording.</strong> A short line on what MetaSecDev offers will go here, in Brian’s words. This draft does not invent services, clients, credentials or history.</p>
+      </section>
+
+      <section id="research" aria-labelledby="research-heading">
+        <h2 id="research-heading">Research</h2>
+        <p class="reviewed">Last reviewed 21 November 2026</p>
+        <p>Each area is a short card. Wording is measured: results are described as proposed or tested, not as proved or refuted, unless they have been formally checked.</p>
+
+        <div class="subsections">
+          <article class="card" id="quantum" aria-labelledby="quantum-heading">
+            <div class="card-head">
+              <h3 id="quantum-heading">Quantum foundations</h3>
+              <span class="pill is-active">Active</span>
+            </div>
+            <p class="reviewed">Last reviewed 21 November 2026</p>
+            <p>This work re-examines public Bell-test and related data for structure that could come from a continuous intrinsic field, using a plan-first method: the analysis plan is fixed before results are produced.</p>
+            <p>A recent result, in plain words: in public Munich and Delft Bell data, any time-of-day, sidereal or CMB-direction part is under about 3 to 5% of the Bell value. Questions remain open.</p>
+            <p>Repository: not yet public.</p>
+          </article>
+
+          <article class="card" id="cosmology" aria-labelledby="cosmology-heading">
+            <div class="card-head">
+              <h3 id="cosmology-heading">Cosmology</h3>
+              <span class="pill is-active">Active</span>
+            </div>
+            <p class="reviewed">Last reviewed 21 November 2026</p>
+            <p>This work tests an intrinsic-field alternative to standard expansion, round by round, reporting numbers with their uncertainties. In round 5, the surviving version of the field was found to be equivalent to steady (coasting) expansion. That is not a claim that expansion has been refuted.</p>
+            <p>What would prove this wrong is a slow spectrum-shift drift test (the Sandage–Loeb test). Steady expansion predicts zero drift; that test has not yet been run here.</p>
+            <p>Repository: not yet public.</p>
+          </article>
+
+          <article class="card" id="proofs" aria-labelledby="proofs-heading">
+            <div class="card-head">
+              <h3 id="proofs-heading">Mathematical proofs</h3>
+              <span class="pill is-published">Published</span>
+            </div>
+            <p class="reviewed">Last reviewed 21 November 2026</p>
+            <p>A hexadecimal digit of pi can be computed without the earlier ones (the Bailey–Borwein–Plouffe, or BBP, formula). A Lean 4 proof checks that extraction for every position <i>n</i>, with an explicit guard bound.</p>
+            <p>Lean code is licensed Apache-2.0. Papers are licensed CC BY 4.0. Brian B Taylor is the sole author; research tools may assist, but are not co-authors.</p>
+            <div class="how-check">
+              <h3>How to check it yourself</h3>
+              <p>The development is in Lean 4. Proofs are kernel-checked. There is no <code>sorry</code>. Headline theorems use only the axioms <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>.</p>
+              <pre><code>git clone https://github.com/metasecdev/math-proofs
+cd math-proofs
+lake exe cache get
+lake build</code></pre>
+            </div>
+            <p>In preparation: finitist formalization in Lean (Mobius / Klein-bottle geometry, finite combinatorial models). No results are stated here.</p>
+            <p class="note"><strong>Open decision — geometric line.</strong> The sentence above is included for review. Decide whether it appears on the public site.</p>
+            <ul class="links">
+              <li>
+                <a href="https://github.com/metasecdev/math-proofs">math-proofs</a>
+                <span class="link-meta">GitHub · verified public, HTTP 200</span>
+              </li>
+              <li>
+                <a href="https://doi.org/10.5281/zenodo.23867088">A formally verified hexadecimal digit extraction for pi with an explicit guard for every position (Lean 4 development)</a>
+                <span class="link-meta">Zenodo, 1 November 2026 · DOI 10.5281/zenodo.23867088, verified HTTP 200</span>
+              </li>
+              <li>
+                <a href="https://medium.com/@metasecdev/you-can-compute-a-hex-digit-of-%CF%80-without-the-ones-before-it-how-do-you-know-its-right-92b0106824e7">You Can Compute a Hex Digit of π Without the Ones Before It. How Do You Know It’s Right?</a>
+                <span class="link-meta">Medium, 1 November 2026 · unverified by fetch (HTTP 403; host blocks bots)</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="security" aria-labelledby="security-heading">
+        <h2 id="security-heading">Security research</h2>
+        <p class="reviewed">Last reviewed 21 November 2026</p>
+        <p>These cards sit together under one heading. Links will be added only to public write-ups that have been reviewed and cleared.</p>
+
+        <div class="subsections">
+          <article class="card" id="threat-intel" aria-labelledby="threat-intel-heading">
+            <div class="card-head">
+              <h3 id="threat-intel-heading">Threat intelligence</h3>
+              <span class="pill">Planned</span>
+            </div>
+            <p class="reviewed">Last reviewed 21 November 2026</p>
+            <p>Public threat-intelligence material on this site will be limited to TLP:CLEAR and TLP:GREEN. Planned items include regular public briefs, newly added known-exploited vulnerabilities with plain-language notes, and ATT&amp;CK-mapped technique write-ups.</p>
+          </article>
+
+          <article class="card" id="malware" aria-labelledby="malware-heading">
+            <div class="card-head">
+              <h3 id="malware-heading">Malware analysis</h3>
+              <span class="pill">Planned</span>
+            </div>
+            <p class="reviewed">Last reviewed 21 November 2026</p>
+            <p>Malware analysis and threat research uses static and dynamic analysis, YARA, and MITRE ATT&amp;CK mapping, with a defensive focus. Public write-ups and detection rules will be linked here only after each item is reviewed and cleared for publication.</p>
+          </article>
+
+          <article class="card" id="llm" aria-labelledby="llm-heading">
+            <div class="card-head">
+              <h3 id="llm-heading">LLM security / sensor behavior</h3>
+              <span class="pill is-active">Research in progress</span>
+            </div>
+            <p class="reviewed">Last reviewed 21 November 2026</p>
+            <p>This work studies how a large language model behaves when it is given environmental sensor readings and its output can affect later readings in a feedback loop. Methods and limits are described in plain language. The work is research in progress. No live or recent sensor data, and no device details, appear on this site.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="how-we-work" aria-labelledby="how-heading">
+        <h2 id="how-heading">How we work</h2>
+        <p class="reviewed">Last reviewed 21 November 2026</p>
+        <ul class="methods">
+          <li>Research plans are fixed and hashed before results are produced.</li>
+          <li>Raw data is kept separate from analysis, with checksums.</li>
+          <li>Corrections are published when a plan or a result needs to change.</li>
+          <li>Null results are stated as open questions, not as refutations.</li>
+          <li>Research tools may assist the work; Brian B Taylor is the sole author.</li>
+        </ul>
+      </section>
+
+      <section id="publications" aria-labelledby="pubs-heading">
+        <h2 id="pubs-heading">Publications</h2>
+        <p class="reviewed">Last reviewed 21 November 2026</p>
+        <p>Only items Brian has published himself are listed here. There is no arXiv record on this page.</p>
+        <ul class="links">
+          <li>
+            <a href="https://doi.org/10.5281/zenodo.23867088">A formally verified hexadecimal digit extraction for pi with an explicit guard for every position (Lean 4 development), version 1.0.1</a>
+            <span class="link-meta">Zenodo, 1 November 2026 · DOI 10.5281/zenodo.23867088, verified HTTP 200</span>
+          </li>
+          <li>
+            <a href="https://medium.com/@metasecdev/you-can-compute-a-hex-digit-of-%CF%80-without-the-ones-before-it-how-do-you-know-its-right-92b0106824e7">You Can Compute a Hex Digit of π Without the Ones Before It. How Do You Know It’s Right?</a>
+            <span class="link-meta">Medium, 1 November 2026 · unverified by fetch (HTTP 403; host blocks bots)</span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <p class="reviewed">Last reviewed 21 November 2026</p>
+        <p>Email <a href="mailto:brian.taylor@metasecdev.com">brian.taylor@metasecdev.com</a>. Public repositories are under <a href="https://github.com/metasecdev">github.com/metasecdev</a>. There is no contact form, and no phone number or postal address is listed.</p>
+        <p>Responsible disclosure: if you find a security issue in the public site or in a public research release, please email that same address rather than posting details in a public tracker. A <code>security.txt</code> file (RFC 9116) will be published at the standard path once the site is live, listing this contact.</p>
+        <ul class="contact-list">
+          <li><a href="mailto:brian.taylor@metasecdev.com">brian.taylor@metasecdev.com</a></li>
+          <li><a href="https://github.com/metasecdev">metasecdev on GitHub</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>MetaSecDev. Local review skeleton — not hosted, not a live site.</p>
+    </div>
+  </footer>
+</body>
+</html>
