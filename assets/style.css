@@ -9,9 +9,6 @@
   --accent-hover: #132c33;
   --link: #1e3f48;
   --link-underline: rgba(30, 63, 72, 0.35);
-  --note-bg: #efe8d4;
-  --note-ink: #4a3c16;
-  --note-line: #c4ad6a;
   --pill-bg: #ece7dc;
   --max: 42rem;
   --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
@@ -214,21 +211,6 @@ pre code { background: none; padding: 0; }
   padding: 0 0 0 1.15rem;
 }
 .methods li { margin: 0 0 0.45rem; }
-
-.note {
-  margin: 0.9rem 0 0;
-  padding: 0.7rem 0.85rem;
-  background: var(--note-bg);
-  color: var(--note-ink);
-  border-left: 3px solid var(--note-line);
-  font-family: var(--font-sans);
-  font-size: 0.9rem;
-  line-height: 1.5;
-}
-.note strong {
-  font-weight: 650;
-  letter-spacing: 0.01em;
-}
 
 .contact-list {
   list-style: none;
